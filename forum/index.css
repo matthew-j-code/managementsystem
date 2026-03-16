@@ -1,0 +1,261 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f5f5f5;
+    color: #333;
+}
+
+a {
+    color: #f7c948;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.navbar {
+    background: #2f2f2f;
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #f7c948;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.navbar-logo {
+    width: 45px;
+    height: 45px;
+    background: url('../images/logo.png') no-repeat center;
+    background-size: contain;
+    border: 2px solid #f7c948;
+    border-radius: 4px;
+}
+
+.company-brand {
+    color: #f7c948;  
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.username-display {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.btn-logout {
+    background: #dc3545;
+    color: #fff;
+    padding: 7px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background: #bb2d3b;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.header-row h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    background: #0066cc;
+    color: #fff;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background: #0052a3;
+}
+
+.filter-box {
+    background: #fff;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.filter-box input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.filter-options {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.topic-card {
+    background: #fff;
+    padding: 18px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    transition: box-shadow 0.2s;
+}
+
+.topic-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+.description {
+    margin: 8px 0;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.topic-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.topic-actions form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+    flex-shrink: 0;
+    padding-bottom: 10px;
+
+}
+
+.badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    justify-content: flex-end;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    background-color: #f0f0f0;
+    color: #333;
+    white-space: nowrap;
+}
+
+.badge-restricted {
+    background: #dc3545;
+    color: white;
+}
+
+.badge-solution {
+    background: #28a745;
+    color: white;
+}
+
+.views {
+    display: block;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #666;
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+
+.btn-restrict,
+.btn-delete {
+    padding: 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: background 0.2s;
+    height: 36px;
+    min-width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-restrict {
+    background: #0066cc;
+    color: white;
+}
+
+.btn-restrict:hover {
+    background: #0052a3;
+}
+
+.btn-delete {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #bb2d3b;
+}
+
+.muted {
+    color: #888;
+    text-align: center;
+    padding: 20px;
+}

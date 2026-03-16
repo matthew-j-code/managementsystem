@@ -1,0 +1,356 @@
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+:root{
+  --bg: #e5e7eb;
+  --panel: #f3f4f6;
+  --panel2: #eef0f3;
+  --text: #111827;
+  --muted: #6b7280;
+  --line: #d1d5db;
+
+  --yellow: #f7c948;         
+  --yellow2: #ffe08a;       
+  --shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+body {
+  background: var(--bg);
+  padding: 18px;
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--panel);
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+}
+
+.company-logo { height: 40px; }
+
+.toForumsButton {
+  background: var(--yellow);
+  border: 1px solid #e1b73f;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.toForumsButton:hover { background: var(--yellow2); }
+
+.mainContainer{
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.sidebar{
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 12px;
+  position: sticky;
+  top: 16px;
+}
+
+.panelHeader{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.panelHeader h2{
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.inboxArea{
+  background: var(--panel2);
+  border: 1px dashed #cfd4dc;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 220px;
+}
+
+.board{
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 12px;
+  min-height: 420px;
+}
+
+.boardHeader{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.boardHeader h2{
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.organiserContainer{
+  display:flex;
+  gap: 14px;
+  align-items: flex-start;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+button { font-size: 14px; }
+
+.createTask,
+.createList,
+.addTask,
+.btnSecondary,
+.btnTertiary{
+  width: 100%;
+  border: 1px solid var(--line);
+  padding: 9px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.createTask,
+.createList,
+.addTask{
+  background: #e8eaee;
+}
+.createTask:hover,
+.createList:hover,
+.addTask:hover{
+  background: #dde1e8;
+  border-color: #c6ccd6;
+}
+
+.createTask{ 
+    border-left: 6px solid var(--yellow); 
+}
+
+.createList{ 
+    border-left: 6px solid var(--yellow); 
+}
+
+.btnSecondary{
+  background: var(--yellow);
+  border-color: #e1b73f;
+}
+.btnSecondary:hover{ background: var(--yellow2); }
+
+.btnTertiary{
+  background: #e8eaee;
+}
+.btnTertiary:hover{ background: #dde1e8; }
+
+.taskContentsInput {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+
+.fieldLabel{
+  display:block;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 6px 0 6px;
+  font-weight: 700;
+}
+
+.taskTextInput {
+  width: 100%;
+  resize: vertical;
+  min-height: 76px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px;
+  outline: none;
+}
+.taskTextInput:focus{
+  border-color: #c8b25a;
+  box-shadow: 0 0 0 3px rgba(247, 201, 72, 0.25);
+}
+
+input[type="date"] {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px;
+  outline: none;
+}
+input[type="date"]:focus{
+  border-color: #c8b25a;
+  box-shadow: 0 0 0 3px rgba(247, 201, 72, 0.25);
+}
+
+.taskList{
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 40px;
+}
+
+.task-card{
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.10);
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  position: relative;
+}
+
+.task-card:hover{
+  border-color: #c7cdd6;
+}
+
+.taskTitle{
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.taskDue{
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.task-card.dragging{
+  cursor: grabbing;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.22);
+  border-color: #d8c46b;
+  transform: rotate(1deg);
+}
+
+.placeholder{
+  border: 2px dashed #d2b84a;
+  border-radius: 10px;
+  background: rgba(247, 201, 72, 0.10);
+}
+
+.drop-hover{
+  outline: 2px solid rgba(247, 201, 72, 0.8);
+  outline-offset: 4px;
+  border-radius: 10px;
+}
+
+.board-list{
+  width: 280px;
+  flex: 0 0 auto;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: var(--shadow);
+}
+
+.listHeader{
+  font-weight: 900;
+  margin-bottom: 10px;
+  padding: 8px 8px;
+  background: #f7f7f8;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  border-left: 6px solid var(--yellow);
+}
+
+.listCreateCard{
+  width: 280px;
+  flex: 0 0 auto;
+  background: #f7f7f8;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: var(--shadow);
+}
+
+.listTitleInput{
+  width: 100%;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  outline: none;
+}
+.listTitleInput:focus{
+  border-color: #c8b25a;
+  box-shadow: 0 0 0 3px rgba(247, 201, 72, 0.25);
+}
+
+@media (max-width: 900px){
+  .mainContainer{
+    grid-template-columns: 1fr;
+  }
+  .sidebar{
+    position: relative;
+    top: auto;
+  }
+}
+
+.taskTopRow{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.listHeaderRow{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:10px;
+}
+
+.listHeaderTitle{
+  font-weight: 900;
+}
+
+.iconBtn{
+  border: 1px solid #d1d5db;
+  background: #f3f4f6;
+  border-radius: 10px;
+  padding: 6px 8px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.iconBtn:hover{
+  background: rgba(247, 201, 72, 0.35);
+  border-color: rgba(247, 201, 72, 0.9);
+}
+
+.pageTitle{
+  flex: 1;
+  text-align: center;
+  font-weight: 600;
+  color: #f3f4f6;
+}
